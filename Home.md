@@ -7,13 +7,13 @@ RESTful hace referencia a un servicio web que implementa la arquitectura REST 10
 
 post-->Crear nuevos recursos
 
-Put---->Modificarlo
+Put---->significaría cambiar TODOS los datos
 
 Get---->Consultarlos
 
 Delete->Borrarlos
 
-Patch -->Modificar mínimamente
+Patch -->Cambiar solo ciertos datos 
 
 
 RECURSO (URI)  ->  OPERACIÓN (verbos HTTP) ->   RESULTADO (código de estado HTTP)
