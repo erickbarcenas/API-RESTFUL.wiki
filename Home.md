@@ -16,4 +16,7 @@ Delete->Borrarlos
 Patch -->Modificar mínimamente
 
 
+RECURSO (URI)  ->  OPERACIÓN (verbos HTTP) ->   RESULTADO (código de estado HTTP)
+
+
 
