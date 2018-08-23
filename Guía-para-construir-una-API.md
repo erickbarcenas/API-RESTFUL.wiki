@@ -12,6 +12,8 @@
 
 [Créer API REST JSON en PHP](https://www.youtube.com/watch?v=vzweSIHojyk)
 
+[Les APIs pour débutants](https://www.youtube.com/watch?v=0FQ6w4CO5Nw)
+
 [An Introduction to API’s](https://restful.io/an-introduction-to-api-s-cee90581ca1b)
 
 [RESTful API With PHP & MySQL](https://www.youtube.com/watch?v=DHUxnUX7Y2Y)
