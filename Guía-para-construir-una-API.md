@@ -17,3 +17,5 @@
 [An Introduction to API’s](https://restful.io/an-introduction-to-api-s-cee90581ca1b)
 
 [RESTful API With PHP & MySQL](https://www.youtube.com/watch?v=DHUxnUX7Y2Y)
+
+[Conecta tu aplicación a web services usando XmlHttpRequest](https://www.youtube.com/watch?v=DHUxnUX7Y2Y)
