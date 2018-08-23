@@ -5,3 +5,7 @@
 [Crea una API REST en 30 segundos con JSON Server](http://www.enrique7mc.com/2017/03/crear-una-api-rest-en-30-segundos-con-json-server/)
 
 [Como Crear una API RestFul Usando el Framework Slim](https://www.youtube.com/watch?v=jJwDehC2sEM)
+
+[PROGRAMACIÓN ORIENTADA A OBJETOS CON PHP](https://www.render2web.com/secciones/cursos-gratis/programacion-orientada-a-objetos-con-php/)
+
+[Creación de una API](https://juanda.gitbooks.io/webapps/content/api/arquitectura-api-rest.html)
