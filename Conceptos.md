@@ -9,3 +9,7 @@
 [PROGRAMACIÓN ORIENTADA A OBJETOS CON PHP](https://www.render2web.com/secciones/cursos-gratis/programacion-orientada-a-objetos-con-php/)
 
 [Creación de una API](https://juanda.gitbooks.io/webapps/content/api/arquitectura-api-rest.html)
+
+[Créer API REST JSON en PHP](https://www.youtube.com/watch?v=vzweSIHojyk)
+
+[An Introduction to API’s](https://restful.io/an-introduction-to-api-s-cee90581ca1b)
