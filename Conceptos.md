@@ -3,3 +3,5 @@
 [Lista de APIs públicas](http://www.enrique7mc.com/2016/05/lista-apis-publicas/#prettyPhoto)
 
 [Crea una API REST en 30 segundos con JSON Server](http://www.enrique7mc.com/2017/03/crear-una-api-rest-en-30-segundos-con-json-server/)
+
+[Como Crear una API RestFul Usando el Framework Slim](https://www.youtube.com/watch?v=jJwDehC2sEM)
