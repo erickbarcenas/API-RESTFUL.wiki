@@ -3,3 +3,5 @@
 [Como usar el reCaptcha con la API Google en PHP](https://www.youtube.com/watch?v=udykvSTqF4Q)
 
 [PHP y MySql - validar un login sencillo con usuario y password](https://www.youtube.com/watch?v=Dt1WxwY2HZU)
+
+[Explicación de Slim](https://www.elserver.com/slim-mini-framework-rest-para-php/)
