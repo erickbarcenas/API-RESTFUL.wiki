@@ -5,3 +5,5 @@
 [PHP y MySql - validar un login sencillo con usuario y password](https://www.youtube.com/watch?v=Dt1WxwY2HZU)
 
 [Explicación de Slim](https://www.elserver.com/slim-mini-framework-rest-para-php/)
+
+[API de Victor Robles](https://victorroblesweb.es/2015/01/16/api-rest-con-slim/)
