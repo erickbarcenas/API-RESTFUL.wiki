@@ -18,5 +18,26 @@ Patch -->Cambiar solo ciertos datos
 
 RECURSO (URI)  ->  OPERACIÓN (verbos HTTP) ->   RESULTADO (código de estado HTTP)
 
+## Slim
 
+Slim es un excelente framework MVC que nos permite crear aplicaciones rápidamente sin levantar una infresctructura llena de módulos y opciones que no vamos a utilizar. 
+Si su sitio web o aplicación necesita controlar muchas rutas muy diferentes y cientos de objetos, conviene inclinarse por otras opciones como Laravel.
+
+Con fines de mostrar cómo la misma URL para distintos pedidos HTTP (GE, POST, PUT, DELETE) tiene un callback diferente, se muestran los siguientes ejemplos:
+
+$app->get('/articles/(:id)', function ($id) {
+    // Devuelve una lista de articulos o un articulo en particular
+});
+
+$app->post('/articles/', function () {
+    // Crea un articulo
+});
+
+$app->put('/articles/:id', function ($id) {
+    // Modifica un articulo
+});
+
+$app->delete('/articles/:id', function ($id) {
+    // Borra un artículo
+});
 
