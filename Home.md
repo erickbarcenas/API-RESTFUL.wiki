@@ -18,7 +18,7 @@ Patch -->Cambiar solo ciertos datos
 
 RECURSO (URI)  ->  OPERACIÓN (verbos HTTP) ->   RESULTADO (código de estado HTTP)
 
-## Slim
+## [Slim](https://www.elserver.com/slim-mini-framework-rest-para-php/)
 
 Slim es un excelente framework MVC que nos permite crear aplicaciones rápidamente sin levantar una infresctructura llena de módulos y opciones que no vamos a utilizar. 
 Si su sitio web o aplicación necesita controlar muchas rutas muy diferentes y cientos de objetos, conviene inclinarse por otras opciones como Laravel.
