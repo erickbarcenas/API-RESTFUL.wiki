@@ -7,3 +7,5 @@
 [Explicación de Slim](https://www.elserver.com/slim-mini-framework-rest-para-php/)
 
 [API de Victor Robles](https://victorroblesweb.es/2015/01/16/api-rest-con-slim/)
+
+[Api completa](https://manuais.iessanclemente.net/index.php/Introduccion_a_API_REST_y_framework_Slim_de_PHP)
